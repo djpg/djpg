@@ -32,7 +32,7 @@ Developing production-oriented AI applications, inference services, and containe
 
 ### 🌐 Connect
 
-[LinkedIn](https://www.linkedin.com/in/david-jimenez-paredes) · [Hugging Face](https://huggingface.co/deepdml) · [Email](mailto:deepd.ml.ai@gmail.com)
+<img src="https://i.imgur.com/KdLlbBV.png" width="20"/>[LinkedIn](https://www.linkedin.com/in/david-jimenez-paredes) · <img src="https://github.com/user-attachments/assets/50330f4e-daaa-4602-b276-6ccb0cd625f3" width="20"/>[Hugging Face](https://huggingface.co/deepdml) · <img src="https://i.imgur.com/MpHzeb6.png" width="20"/>[Email](mailto:deepd.ml.ai@gmail.com)
 
 ---
 
